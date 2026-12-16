@@ -283,18 +283,6 @@ http://localhost:8080
 | Inventory Management | Ya    | Ya       | Tidak    |
 | Dashboard Management | Ya    | Ya       | Tidak    |
 
-## Referensi
+## Dokumentasi
+![Uploading image.png…]()
 
-- https://codeigniter.com/
-- https://learn.microsoft.com/en-us/sql/connect/php/
-- https://fajarbaskoro.blogspot.com/2021/05/crud-dalam-ci.html
-
-## Author
-
-Derryell Josua Ekklesio Pandiangan
-
-Teknik Informatika
-
-Institut Teknologi Sepuluh Nopember
-
-Pemrograman Berbasis Kerangka Kerja — Pertemuan 12
