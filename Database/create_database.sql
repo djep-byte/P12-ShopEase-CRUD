@@ -1,0 +1,2 @@
+IF DB_ID('ShopEaseAuthDB') IS NULL CREATE DATABASE ShopEaseAuthDB;
+GO

@@ -1,0 +1,7 @@
+site/vendor/
+site/.env
+.env
+site/writable/logs/*
+site/writable/session/*
+site/writable/cache/*
+site/writable/debugbar/*
